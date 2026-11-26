@@ -1,0 +1,8120 @@
+[
+ {
+  "result": "Cave Column",
+  "a": "Cave Dirt",
+  "b": "Dark Cave Background",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Chocolate Swirl Block",
+  "a": "White Chocolate Block",
+  "b": "Chocolate Block",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 60
+ },
+ {
+  "result": "Cosmic Unicorn Bracelet",
+  "a": "Galactic Starseed",
+  "b": "Happy Unicorn Block",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 100
+ },
+ {
+  "result": "Door",
+  "a": "Dirt",
+  "b": "Cave Background",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Egg Wallpaper",
+  "a": "Magic Egg",
+  "b": "Red Royal Wallpaper",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 999
+ },
+ {
+  "result": "Eye Cleaning Solution",
+  "a": "Waterfall",
+  "b": "Aqua Cave Crystal",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 25
+ },
+ {
+  "result": "Fortune Cookie",
+  "a": "Paper Dividing Wall",
+  "b": "Chinese Arch",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 45
+ },
+ {
+  "result": "Glass Pane",
+  "a": "Rock",
+  "b": "Lava",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Grass",
+  "a": "Dirt",
+  "b": "Rock",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Hidden Eggs",
+  "a": "Magic Egg",
+  "b": "Happy Flower Grass",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 21
+ },
+ {
+  "result": "Infected Block",
+  "a": "Starseed",
+  "b": "Mutated",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 20
+ },
+ {
+  "result": "Lava Rock",
+  "a": "Cave Background",
+  "b": "Lava",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Lucky Token",
+  "a": "Paper Dividing Wall",
+  "b": "Coin Door",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 50
+ },
+ {
+  "result": "Martian Tree",
+  "a": "Martian Soil",
+  "b": "Mars Rock",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Red Crayon",
+  "a": "Green Stuff",
+  "b": "Blue Stuff",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 72
+ },
+ {
+  "result": "Sheet Music: Flat Flute",
+  "a": "Sheet Music: Flute Note",
+  "b": "Rock",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 19
+ },
+ {
+  "result": "Sheet Music: Flat Spanish Guitar",
+  "a": "Sheet Music: Spanish Guitar",
+  "b": "Rock",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 19
+ },
+ {
+  "result": "Sheet Music: Flat Violin",
+  "a": "Sheet Music: Violin Note",
+  "b": "Rock",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 19
+ },
+ {
+  "result": "Sign",
+  "a": "Cave Background",
+  "b": "Rock",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Silkworm Toy",
+  "a": "Happy Flower Grass",
+  "b": "Pinata Block",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 40
+ },
+ {
+  "result": "Waistcoat and Jacket",
+  "a": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "b": "Red Royal Wallpaper",
+  "tier": 2,
+  "note": "",
+  "legacy": true,
+  "rarity": 84
+ },
+ {
+  "result": "Weeping Willow Streamers",
+  "a": "Weeping Willow Foliage",
+  "b": "Weeping Willow Branch",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Wood Block",
+  "a": "Dirt",
+  "b": "Lava",
+  "tier": 2,
+  "note": "",
+  "legacy": false,
+  "rarity": 2
+ },
+ {
+  "result": "Amber Glass",
+  "a": "Dirt",
+  "b": "Glass Pane",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Bricks",
+  "a": "Rock",
+  "b": "Grass",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Cargo Shorts",
+  "a": "Dirt",
+  "b": "Wood Block",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Crappy Sign",
+  "a": "Dirt",
+  "b": "Door",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Daisy",
+  "a": "Dirt",
+  "b": "Grass",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Happy Joy Plaque",
+  "a": "Door",
+  "b": "Cave Background",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Mushroom",
+  "a": "Cave Background",
+  "b": "Grass",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Pointy Sign",
+  "a": "Door",
+  "b": "Sign",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Rock Background",
+  "a": "Rock",
+  "b": "Door",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Rose",
+  "a": "Grass",
+  "b": "Lava",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Super Crate Box",
+  "a": "Dirt",
+  "b": "Sign",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Terracotta Pot",
+  "a": "Martian Tree",
+  "b": "Martian Soil",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Torch",
+  "a": "Sign",
+  "b": "Lava",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Wheat",
+  "a": "Grass",
+  "b": "Sand",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 3
+ },
+ {
+  "result": "Wooden Background",
+  "a": "Grass",
+  "b": "Door",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Wooden Platform",
+  "a": "Wood Block",
+  "b": "Grass",
+  "tier": 3,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Aqua Block",
+  "a": "Bricks",
+  "b": "Glass Pane",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Black Block",
+  "a": "Bricks",
+  "b": "Cave Background",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Brown Block",
+  "a": "Bricks",
+  "b": "Dirt",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Cliffside",
+  "a": "Rock Background",
+  "b": "Boulder",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Danger Sign",
+  "a": "Lava",
+  "b": "Pointy Sign",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Flowery Wallpaper",
+  "a": "Wooden Background",
+  "b": "Daisy",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Green Block",
+  "a": "Bricks",
+  "b": "Grass",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Grey Block",
+  "a": "Bricks",
+  "b": "Rock",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Hand Torch",
+  "a": "Torch",
+  "b": "Cave Dirt",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Messy Brown Hair",
+  "a": "Crappy Sign",
+  "b": "Grass",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Mini Blocks",
+  "a": "Sandstone Wall",
+  "b": "Terracotta Pot",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Mud Glob",
+  "a": "Daisy",
+  "b": "Dirt",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Pastel Bricks",
+  "a": "Magic Egg",
+  "b": "Bricks",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Pastel Pants",
+  "a": "Magic Egg",
+  "b": "Daisy",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Poppy",
+  "a": "Rose",
+  "b": "Daisy",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Red Block",
+  "a": "Bricks",
+  "b": "Lava",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Shallot Mustache",
+  "a": "Mushroom",
+  "b": "Grass",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Stinky Socks",
+  "a": "Mushroom",
+  "b": "Dirt",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "Tan Shirt",
+  "a": "Rock Background",
+  "b": "Dirt",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 4
+ },
+ {
+  "result": "White Block",
+  "a": "Bricks",
+  "b": "Mushroom",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Window",
+  "a": "Glass Pane",
+  "b": "Wooden Background",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Wooden Table",
+  "a": "Wooden Platform",
+  "b": "Wood Block",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Yellow Block",
+  "a": "Bricks",
+  "b": "Daisy",
+  "tier": 4,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Barn Block",
+  "a": "Super Crate Box",
+  "b": "Red Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Biker Stache",
+  "a": "Brown Block",
+  "b": "Grass",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Black Pants",
+  "a": "Black Block",
+  "b": "Door",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Blonde Bombshell",
+  "a": "Yellow Block",
+  "b": "Grass",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Boots",
+  "a": "Black Block",
+  "b": "Rock",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Brick Background",
+  "a": "Bricks",
+  "b": "Black Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Brown Hair",
+  "a": "Brown Block",
+  "b": "Dirt",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Brown Shoes",
+  "a": "Brown Block",
+  "b": "Cave Background",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Bunny Mask",
+  "a": "Magic Egg",
+  "b": "Flowery Wallpaper",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Bush",
+  "a": "Poppy",
+  "b": "Rose",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Cyclopean Visor",
+  "a": "Window",
+  "b": "Red Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Death Spikes",
+  "a": "Danger Sign",
+  "b": "Rock Background",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Dungeon Door",
+  "a": "Door",
+  "b": "Window",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Evil Bricks",
+  "a": "Black Block",
+  "b": "Lava",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Flashlight",
+  "a": "Black Block",
+  "b": "Yellow Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Glass Block",
+  "a": "Aqua Block",
+  "b": "Glass Pane",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Gold-Rimmed Glasses",
+  "a": "Yellow Block",
+  "b": "Window",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Green Shirt",
+  "a": "Grass",
+  "b": "Green Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Green Skirt",
+  "a": "Poppy",
+  "b": "Green Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Hot Head",
+  "a": "Red Block",
+  "b": "Lava",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Jeans",
+  "a": "Aqua Block",
+  "b": "Rock",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Long Brown Hair",
+  "a": "Wooden Table",
+  "b": "Grass",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Lovely Pink Dress",
+  "a": "Flowery Wallpaper",
+  "b": "Mushroom",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Orange Block",
+  "a": "Bricks",
+  "b": "Poppy",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Painting: Dink Duck",
+  "a": "Yellow Block",
+  "b": "Wooden Background",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Painting: Yerfdog",
+  "a": "White Block",
+  "b": "Wooden Background",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Pastel Aqua Block",
+  "a": "Magic Egg",
+  "b": "Aqua Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Pastel Green Block",
+  "a": "Magic Egg",
+  "b": "Green Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Pastel Pink Block",
+  "a": "Magic Egg",
+  "b": "Red Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Pastel Yellow Block",
+  "a": "Magic Egg",
+  "b": "Yellow Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Pencil",
+  "a": "Yellow Block",
+  "b": "Wood Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Peplum Top",
+  "a": "Pastel Blue Wallpaper",
+  "b": "Flowery Wallpaper",
+  "tier": 5,
+  "note": "",
+  "legacy": true,
+  "rarity": 27
+ },
+ {
+  "result": "Red Bricks",
+  "a": "Red Block",
+  "b": "Bricks",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Red Hair",
+  "a": "Grass",
+  "b": "Red Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Red Riding Hood",
+  "a": "Red Block",
+  "b": "Mushroom",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Red Wood Wall",
+  "a": "Red Block",
+  "b": "Wooden Background",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Referee Shirt",
+  "a": "Black Block",
+  "b": "White Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Rock Platform",
+  "a": "Cliffside",
+  "b": "Mars Rock",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Rooster Hat",
+  "a": "Yellow Block",
+  "b": "White Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Santa Hat",
+  "a": "Red Block",
+  "b": "White Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Santa Pants",
+  "a": "Lava",
+  "b": "Grey Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Santa Vest",
+  "a": "Lava",
+  "b": "White Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Shades",
+  "a": "Black Block",
+  "b": "Glass Pane",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Sheet Music: Blank",
+  "a": "Super Crate Box",
+  "b": "White Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Stone Wall",
+  "a": "Grey Block",
+  "b": "Rock",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "Stripey Wallpaper",
+  "a": "Aqua Block",
+  "b": "Green Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Toilet",
+  "a": "Crappy Sign",
+  "b": "Brown Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Top Hat",
+  "a": "Black Block",
+  "b": "Mushroom",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Tuxedo",
+  "a": "Grey Block",
+  "b": "Rose",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Wooden Window",
+  "a": "Window",
+  "b": "Wooden Background",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Worthless Rags",
+  "a": "Dirt",
+  "b": "Mud Glob",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 5
+ },
+ {
+  "result": "X-Ray Specs",
+  "a": "Glass Pane",
+  "b": "White Block",
+  "tier": 5,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Afro",
+  "a": "Bush",
+  "b": "Black Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Asbestos Boots",
+  "a": "Evil Bricks",
+  "b": "Yellow Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Axolotl Hoodie",
+  "a": "Pastel Pink Block",
+  "b": "Magic Infused Stone",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Barn Door",
+  "a": "Door",
+  "b": "Barn Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Barrel",
+  "a": "Dungeon Door",
+  "b": "Super Crate Box",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Baseball Cap",
+  "a": "Bush",
+  "b": "Wooden Platform",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Bathtub",
+  "a": "Toilet",
+  "b": "White Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Big Glasses",
+  "a": "Window",
+  "b": "Wooden Window",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Big Old Sideways Arrow",
+  "a": "Orange Block",
+  "b": "Pointy Sign",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Biohazard Sign",
+  "a": "Danger Sign",
+  "b": "Orange Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Blueberry",
+  "a": "Bush",
+  "b": "Mushroom",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Briefcase",
+  "a": "Brown Block",
+  "b": "Stripey Wallpaper",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Bunny Tail",
+  "a": "Magic Egg",
+  "b": "Bush",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Burglar Mask",
+  "a": "Cave Background",
+  "b": "Brick Background",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Cactus",
+  "a": "Death Spikes",
+  "b": "Bush",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Candy Cane Block",
+  "a": "White Block",
+  "b": "Red Wood Wall",
+  "tier": 6,
+  "note": "",
+  "legacy": true,
+  "rarity": 14
+ },
+ {
+  "result": "Cave Platform",
+  "a": "Cave Column",
+  "b": "Rock Platform",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Checker Wallpaper",
+  "a": "Window",
+  "b": "Evil Bricks",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Cuzco Wall Mount",
+  "a": "Painting: Yerfdog",
+  "b": "Dungeon Door",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Devil Horns",
+  "a": "Lava",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Dresser",
+  "a": "Wooden Table",
+  "b": "Dungeon Door",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Egg Shell Spikes",
+  "a": "Magic Egg",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Exclamation Sign",
+  "a": "Barn Block",
+  "b": "Martian Tree",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Flat-top",
+  "a": "Rock Platform",
+  "b": "Wooden Table",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Foliage",
+  "a": "Bush",
+  "b": "Hedge",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Froghat",
+  "a": "Aqua Block",
+  "b": "Bush",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Gambler's Visor",
+  "a": "Green Block",
+  "b": "Glass Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Green Blouse",
+  "a": "Bush",
+  "b": "Green Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Grimstone",
+  "a": "Grass",
+  "b": "Stone Wall",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "House Entrance",
+  "a": "Dungeon Door",
+  "b": "Door",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Hover Platform",
+  "a": "Rock Platform",
+  "b": "Starseed",
+  "tier": 6,
+  "note": "",
+  "legacy": true,
+  "rarity": 15
+ },
+ {
+  "result": "Messy Auburn Tresses",
+  "a": "Red Bricks",
+  "b": "Crappy Sign",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Olde Timey Radio",
+  "a": "Toilet",
+  "b": "Dungeon Door",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Orange",
+  "a": "Poppy",
+  "b": "Bush",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Pastel Aqua Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Aqua Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Pastel Green Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Green Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Pastel Orange Block",
+  "a": "Magic Egg",
+  "b": "Orange Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 10
+ },
+ {
+  "result": "Pastel Pink Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Pink Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Pastel Suit",
+  "a": "Magic Egg",
+  "b": "Painting: Dink Duck",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Pastel Yellow Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Yellow Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Patent Leather Shoes",
+  "a": "Brick Background",
+  "b": "Grey Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Pigtails",
+  "a": "Orange Block",
+  "b": "Daisy",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Polka Dot Block",
+  "a": "White Block",
+  "b": "Orange Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Portcullis",
+  "a": "Dungeon Door",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Red Coat",
+  "a": "Red Block",
+  "b": "Bush",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Red Glass Block",
+  "a": "Glass Block",
+  "b": "Red Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Rotten Egg",
+  "a": "Magic Egg",
+  "b": "Evil Bricks",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 6
+ },
+ {
+  "result": "Sheet Music: Drums",
+  "a": "Sheet Music: Blank",
+  "b": "Brown Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Sheet Music: Piano Note",
+  "a": "Sheet Music: Blank",
+  "b": "Green Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Sheet Music: Sax Note",
+  "a": "Sheet Music: Blank",
+  "b": "Yellow Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Sheet Music: Sharp Flute",
+  "a": "Sheet Music: Flute Note",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": true,
+  "rarity": 26
+ },
+ {
+  "result": "Sheet Music: Sharp Spanish Guitar",
+  "a": "Sheet Music: Spanish Guitar",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": true,
+  "rarity": 26
+ },
+ {
+  "result": "Sheet Music: Sharp Violin",
+  "a": "Sheet Music: Violin Note",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": true,
+  "rarity": 26
+ },
+ {
+  "result": "Sidewalk",
+  "a": "Red Bricks",
+  "b": "Grey Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Spikey Hair",
+  "a": "Death Spikes",
+  "b": "Yellow Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Staircase",
+  "a": "Red Wood Wall",
+  "b": "Wooden Platform",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Stalactite",
+  "a": "Dark Cave Background",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Stalagmite",
+  "a": "Cave Dirt",
+  "b": "Death Spikes",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Sword",
+  "a": "Death Spikes",
+  "b": "Rock Background",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Texas Limestone",
+  "a": "Stone Wall",
+  "b": "Cliffside",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Tiger Block",
+  "a": "Black Block",
+  "b": "Orange Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Tomato",
+  "a": "Red Bricks",
+  "b": "Mud Glob",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Twisted Spikes",
+  "a": "Death Spikes",
+  "b": "Evil Bricks",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Viking Helmet",
+  "a": "Stone Wall",
+  "b": "Pointy Sign",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Water Bucket",
+  "a": "Toilet",
+  "b": "Aqua Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "White Beard",
+  "a": "White Block",
+  "b": "Bush",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Window Curtains",
+  "a": "Window",
+  "b": "Pastel Pink Block",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Wooden Chair",
+  "a": "Wooden Platform",
+  "b": "Toilet",
+  "tier": 6,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Ancient Stone Gate",
+  "a": "Portcullis",
+  "b": "Sandstone Wall",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Apple",
+  "a": "Blueberry",
+  "b": "Red Bricks",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "Aqua Hair",
+  "a": "Happy Unicorn Block",
+  "b": "Pastel Aqua Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 57
+ },
+ {
+  "result": "Arrow Placard",
+  "a": "Big Old Sideways Arrow",
+  "b": "Pointy Sign",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Barky's Mask",
+  "a": "Barrel",
+  "b": "Painting: Yerfdog",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Baseball Bat",
+  "a": "House Entrance",
+  "b": "Sign",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Bed",
+  "a": "Wooden Chair",
+  "b": "Mushroom",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Big Old Down Arrow",
+  "a": "Devil Horns",
+  "b": "Pointy Sign",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Blue Block",
+  "a": "Blueberry",
+  "b": "Bricks",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Brainwave Capacitor",
+  "a": "Olde Timey Radio",
+  "b": "Yellow Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Bubble Wrap",
+  "a": "Blueberry",
+  "b": "Glass Pane",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Bunny Ears",
+  "a": "Magic Egg",
+  "b": "Polka Dot Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Checkered Espadrille",
+  "a": "Wooden Platform",
+  "b": "Checker Wallpaper",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 15
+ },
+ {
+  "result": "Climbing Vine",
+  "a": "Foliage",
+  "b": "Staircase",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Clown Nose",
+  "a": "Tomato",
+  "b": "Happy Joy Plaque",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Clown Pants",
+  "a": "Happy Joy Plaque",
+  "b": "Polka Dot Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Command - Basic Shot Left",
+  "a": "Olde Timey Radio",
+  "b": "Exclamation Sign",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 24
+ },
+ {
+  "result": "Command - Move",
+  "a": "Olde Timey Radio",
+  "b": "Pointy Sign",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Cosmic Hair",
+  "a": "Starseed",
+  "b": "Pastel Green Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 17
+ },
+ {
+  "result": "Cosmic Mustache",
+  "a": "Starseed",
+  "b": "Twisted Spikes",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 23
+ },
+ {
+  "result": "Dark Aqua Block",
+  "a": "Grimstone",
+  "b": "Aqua Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Dark Brown Block",
+  "a": "Grimstone",
+  "b": "Brown Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Dark Green Block",
+  "a": "Grimstone",
+  "b": "Green Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Dark Grey Block",
+  "a": "Grimstone",
+  "b": "Grey Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Dark Orange Block",
+  "a": "Grimstone",
+  "b": "Orange Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Dark Red Block",
+  "a": "Grimstone",
+  "b": "Red Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Dark Yellow Block",
+  "a": "Grimstone",
+  "b": "Yellow Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Dotted Dress",
+  "a": "Polka Dot Block",
+  "b": "Red Royal Wallpaper",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Firefighter Jacket - Yellow",
+  "a": "Big Old Sideways Arrow",
+  "b": "Orange Block",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "Flower Sarong",
+  "a": "Pastel Pink Flower Block",
+  "b": "Rose",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Gargoyle",
+  "a": "Grimstone",
+  "b": "Devil Horns",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Grey Hair Bun",
+  "a": "Olde Timey Radio",
+  "b": "Grey Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "Ice Crust Block",
+  "a": "Water Bucket",
+  "b": "Glass Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "Just One Boxing Glove",
+  "a": "Blueberry",
+  "b": "Red Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Lattice Background",
+  "a": "Wooden Chair",
+  "b": "Wooden Background",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Leaf Block",
+  "a": "Foliage",
+  "b": "Pastel Green Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 25
+ },
+ {
+  "result": "Leopard Leggings",
+  "a": "Pastel Orange Block",
+  "b": "Cliffside",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Long Black Hair",
+  "a": "Portcullis",
+  "b": "Black Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 20
+ },
+ {
+  "result": "Monster Feet",
+  "a": "Devil Horns",
+  "b": "Green Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Old-Timey Hat",
+  "a": "Olde Timey Radio",
+  "b": "Brown Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "One-Way Block",
+  "a": "Big Old Sideways Arrow",
+  "b": "Starseed",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 23
+ },
+ {
+  "result": "Party Polka Shirt",
+  "a": "Polka Dot Block",
+  "b": "Blue Royal Wallpaper",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Pastel Dress - Aqua",
+  "a": "Magic Egg",
+  "b": "Pastel Aqua Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Pastel Dress - Green",
+  "a": "Magic Egg",
+  "b": "Pastel Green Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 8
+ },
+ {
+  "result": "Pastel Dress - Pink",
+  "a": "Magic Egg",
+  "b": "Pastel Pink Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 7
+ },
+ {
+  "result": "Pastel Dress - Yellow",
+  "a": "Magic Egg",
+  "b": "Pastel Yellow Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 9
+ },
+ {
+  "result": "Pastel Mondrian Block",
+  "a": "Magic Egg",
+  "b": "Grimstone",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Pastel Orange Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Orange Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Pickaxe",
+  "a": "Portcullis",
+  "b": "Cave Background",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Picket Fence",
+  "a": "Wooden Chair",
+  "b": "White Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Pink Hair",
+  "a": "Happy Unicorn Block",
+  "b": "Pastel Pink Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 56
+ },
+ {
+  "result": "Platinum Blonde Hair",
+  "a": "White Block",
+  "b": "Pastel Yellow Flower Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Plumbing",
+  "a": "Bathtub",
+  "b": "Green Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Rock Hammer",
+  "a": "Cave Platform",
+  "b": "Stalagmite",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Rubber Ducky",
+  "a": "Bathtub",
+  "b": "Painting: Dink Duck",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Sabertooth-Skin Toga",
+  "a": "Pastel Orange Block",
+  "b": "Polka Dot Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 25
+ },
+ {
+  "result": "Salt Block",
+  "a": "Texas Limestone",
+  "b": "Stalactite",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Sandstone",
+  "a": "Cactus",
+  "b": "Dirt",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "School Desk",
+  "a": "Orange Block",
+  "b": "Wooden Chair",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 20
+ },
+ {
+  "result": "Seaweed",
+  "a": "Bush",
+  "b": "Water Bucket",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Secret Passage",
+  "a": "Big Old Sideways Arrow",
+  "b": "Wood Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Sexy Boxers",
+  "a": "Polka Dot Block",
+  "b": "Rose",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Shampoo",
+  "a": "Water Bucket",
+  "b": "Aqua Cave Crystal",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "Sheet Music: Flat Piano",
+  "a": "Sheet Music: Piano Note",
+  "b": "Rock",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Sheet Music: Flat Sax",
+  "a": "Sheet Music: Sax Note",
+  "b": "Rock",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Sheet Music: Sharp Piano",
+  "a": "Sheet Music: Piano Note",
+  "b": "Death Spikes",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Sheet Music: Sharp Sax",
+  "a": "Sheet Music: Sax Note",
+  "b": "Death Spikes",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Shredded T-Shirt",
+  "a": "Devil Horns",
+  "b": "Grey Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 13
+ },
+ {
+  "result": "Snorkel",
+  "a": "Bathtub",
+  "b": "Glass Pane",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Sock On The Wall",
+  "a": "Red Royal Wallpaper",
+  "b": "Texas Limestone",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 39
+ },
+ {
+  "result": "Street Sign",
+  "a": "Pointy Sign",
+  "b": "Sidewalk",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Tangram Block",
+  "a": "Checker Wallpaper",
+  "b": "Grey Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Tangyuan",
+  "a": "Water Bucket",
+  "b": "Wheat",
+  "tier": 7,
+  "note": "",
+  "legacy": true,
+  "rarity": 15
+ },
+ {
+  "result": "Tenement Building",
+  "a": "House Entrance",
+  "b": "Garbage",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 11
+ },
+ {
+  "result": "Tie Dyed Shirt",
+  "a": "Polka Dot Block",
+  "b": "Checker Wallpaper",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 26
+ },
+ {
+  "result": "TV Head",
+  "a": "Olde Timey Radio",
+  "b": "Wood Block",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Wrought-Iron Fence",
+  "a": "Portcullis",
+  "b": "Pencil",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Zombie-Stompin' Boots",
+  "a": "Grimstone",
+  "b": "Death Spikes",
+  "tier": 7,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Acid",
+  "a": "Plumbing",
+  "b": "Cactus",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 35
+ },
+ {
+  "result": "Air Duct",
+  "a": "Dark Grey Block",
+  "b": "Grey Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 15
+ },
+ {
+  "result": "Alien Block",
+  "a": "Starseed",
+  "b": "Dark Green Block",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "Amphora",
+  "a": "Ancient Stone Gate",
+  "b": "Barrel",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 28
+ },
+ {
+  "result": "Ancient Block",
+  "a": "Ancient Stone Gate",
+  "b": "Mini Blocks",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Antidote",
+  "a": "Apple",
+  "b": "Blueberry",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Backpack",
+  "a": "Bed",
+  "b": "Super Crate Box",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Big Goofy Teeth",
+  "a": "Magic Egg",
+  "b": "Ancient Stone Gate",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Blue Glass Block",
+  "a": "Blue Block",
+  "b": "Glass Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Blue Star Wallpaper",
+  "a": "Blue Block",
+  "b": "Amber Glass",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Checkered Pajamas",
+  "a": "Bed",
+  "b": "Checker Wallpaper",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 25
+ },
+ {
+  "result": "Cherry",
+  "a": "Dark Red Block",
+  "b": "Blueberry",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Climbing Wall",
+  "a": "Climbing Vine",
+  "b": "Cave Column",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 32
+ },
+ {
+  "result": "Clown Shoes",
+  "a": "Rubber Ducky",
+  "b": "Red Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 27
+ },
+ {
+  "result": "Copper Plumbing",
+  "a": "Plumbing",
+  "b": "Orange Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 27
+ },
+ {
+  "result": "Coral",
+  "a": "Seaweed",
+  "b": "Ocean Rock",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Dark Blue Block",
+  "a": "Blue Block",
+  "b": "Grimstone",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Das Red Balloon",
+  "a": "Bubble Wrap",
+  "b": "Red Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Disguise Glasses",
+  "a": "Secret Passage",
+  "b": "Window",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 21
+ },
+ {
+  "result": "Diving Board",
+  "a": "Sandstone",
+  "b": "Wooden Platform",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Dreamstone Block",
+  "a": "Bed",
+  "b": "Orange Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Firefighter Pants - Yellow",
+  "a": "Orange Block",
+  "b": "Big Old Down Arrow",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "For Sale Sign",
+  "a": "Street Sign",
+  "b": "Red Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "Gem Sign",
+  "a": "Street Sign",
+  "b": "Yellow Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Giant Candle",
+  "a": "Climbing Vine",
+  "b": "Torch",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 33
+ },
+ {
+  "result": "Ginger Hair Bun",
+  "a": "Red Wood Wall",
+  "b": "Dark Orange Block",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 24
+ },
+ {
+  "result": "Granite Block",
+  "a": "Sandstone",
+  "b": "Stone Wall",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Green Eye Drops",
+  "a": "Eye Cleaning Solution",
+  "b": "Dark Green Block",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 37
+ },
+ {
+  "result": "Green Hair Dye",
+  "a": "Dark Green Block",
+  "b": "Shampoo",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 34
+ },
+ {
+  "result": "Iron Bars",
+  "a": "Plumbing",
+  "b": "Death Spikes",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 26
+ },
+ {
+  "result": "Jade Block",
+  "a": "Dark Aqua Block",
+  "b": "Dark Green Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Jodhpurs",
+  "a": "Sandstone",
+  "b": "Window Curtains",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 29
+ },
+ {
+  "result": "Kansas Curls",
+  "a": "Pastel Yellow Block",
+  "b": "Rubber Ducky",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Long Black Bangs",
+  "a": "Big Old Down Arrow",
+  "b": "Black Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Long Blonde Bangs",
+  "a": "Big Old Down Arrow",
+  "b": "Sandstone Wall",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Lumber Axe",
+  "a": "Dark Brown Block",
+  "b": "Dark Grey Block",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "Military Radio",
+  "a": "Sheet Music: Sharp Piano",
+  "b": "Biohazard Sign",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Music Box",
+  "a": "Rubber Ducky",
+  "b": "Olde Timey Radio",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 38
+ },
+ {
+  "result": "Note Block",
+  "a": "Blue Block",
+  "b": "Olde Timey Radio",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Outie Block",
+  "a": "Bubble Wrap",
+  "b": "Pastel Aqua Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 20
+ },
+ {
+  "result": "Overgrown Vines",
+  "a": "Climbing Vine",
+  "b": "Dark Green Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Pastel Blue Block",
+  "a": "Magic Egg",
+  "b": "Blue Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Pastel Dress - Orange",
+  "a": "Magic Egg",
+  "b": "Pastel Orange Flower Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Peg Leg",
+  "a": "Rubber Ducky",
+  "b": "Wooden Table",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 29
+ },
+ {
+  "result": "Pitchfork",
+  "a": "Wrought-Iron Fence",
+  "b": "Crappy Sign",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 27
+ },
+ {
+  "result": "Purple Block",
+  "a": "Blue Block",
+  "b": "Red Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "Red Eye Drops",
+  "a": "Eye Cleaning Solution",
+  "b": "Dark Red Block",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 36
+ },
+ {
+  "result": "Red Hair Dye",
+  "a": "Dark Red Block",
+  "b": "Shampoo",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 33
+ },
+ {
+  "result": "Red Sweatpants",
+  "a": "Big Old Down Arrow",
+  "b": "White Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 19
+ },
+ {
+  "result": "Rock Chisel",
+  "a": "Arrow Placard",
+  "b": "Teeny Blocks",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 21
+ },
+ {
+  "result": "Ruined Sign",
+  "a": "Crappy Sign",
+  "b": "Climbing Vine",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 33
+ },
+ {
+  "result": "Rustic Fence",
+  "a": "Picket Fence",
+  "b": "Crappy Sign",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 20
+ },
+ {
+  "result": "Screen Door",
+  "a": "Lattice Background",
+  "b": "Door",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Seagull",
+  "a": "Rubber Ducky",
+  "b": "Seaweed",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Secret Of Growtopia",
+  "a": "Secret Passage",
+  "b": "Sheet Music: Blank",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Sheet Music: Bass Note",
+  "a": "Blue Block",
+  "b": "Sheet Music: Blank",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Skeletal Throne",
+  "a": "School Desk",
+  "b": "Mutated",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 30
+ },
+ {
+  "result": "Ski Cap",
+  "a": "Blue Block",
+  "b": "Mushroom",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Star Iron",
+  "a": "Wrought-Iron Fence",
+  "b": "Galactic Starseed",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 74
+ },
+ {
+  "result": "Sugar Cane",
+  "a": "Happy Joy Plaque",
+  "b": "Seaweed",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Swiss Cheese Block",
+  "a": "Bubble Wrap",
+  "b": "Pastel Yellow Block",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Viney Block",
+  "a": "Dark Green Block",
+  "b": "Grass",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Viney Wallpaper",
+  "a": "Dark Aqua Block",
+  "b": "Grass",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Wall Like An Egyptian",
+  "a": "Sandstone",
+  "b": "Mud Glob",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Western Building",
+  "a": "Tenement Building",
+  "b": "Sand",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 12
+ },
+ {
+  "result": "Wicker Basket",
+  "a": "Magic Egg",
+  "b": "Lattice Background",
+  "tier": 8,
+  "note": "",
+  "legacy": false,
+  "rarity": 16
+ },
+ {
+  "result": "Xenoid Block",
+  "a": "Starseed",
+  "b": "Dark Aqua Block",
+  "tier": 8,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "3D Glasses",
+  "a": "Red Glass Block",
+  "b": "Blue Glass Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 33
+ },
+ {
+  "result": "Acid-Washed Skinny Jeans",
+  "a": "Acid",
+  "b": "Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 50
+ },
+ {
+  "result": "Adventure Tomb Gate",
+  "a": "Portcullis",
+  "b": "Ruined Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 49
+ },
+ {
+  "result": "Air Vent",
+  "a": "Air Duct",
+  "b": "Window",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Antler Hat",
+  "a": "Das Red Balloon",
+  "b": "Cuzco Wall Mount",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Asteroid",
+  "a": "Starseed",
+  "b": "Seagull",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 54
+ },
+ {
+  "result": "Big Old Up Arrow",
+  "a": "Das Red Balloon",
+  "b": "Pointy Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Blue Eye Drops",
+  "a": "Eye Cleaning Solution",
+  "b": "Dark Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 47
+ },
+ {
+  "result": "Blue Hair Dye",
+  "a": "Dark Blue Block",
+  "b": "Shampoo",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 44
+ },
+ {
+  "result": "Blue Skirt",
+  "a": "Blue Block",
+  "b": "Pastel Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Blue Star Shoes",
+  "a": "Blue Star Wallpaper",
+  "b": "Obelisk",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 48
+ },
+ {
+  "result": "Bridal Veil",
+  "a": "Screen Door",
+  "b": "White Block",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 23
+ },
+ {
+  "result": "Bubble Gum",
+  "a": "Das Red Balloon",
+  "b": "Pastel Pink Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Candy Cane Fence",
+  "a": "Wrought-Iron Fence",
+  "b": "Sugar Cane",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 48
+ },
+ {
+  "result": "Candy Cane Platform",
+  "a": "Rock Platform",
+  "b": "Sugar Cane",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 29
+ },
+ {
+  "result": "Card Block",
+  "a": "Tangram Block",
+  "b": "Das Red Balloon",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Cash Register",
+  "a": "Military Radio",
+  "b": "Gargoyle",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 52
+ },
+ {
+  "result": "Chocolate Cherry Block",
+  "a": "Cherry",
+  "b": "Dark Chocolate Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 73
+ },
+ {
+  "result": "Climbing Boots",
+  "a": "Climbing Wall",
+  "b": "Stalactite",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 41
+ },
+ {
+  "result": "Cloudstone Block",
+  "a": "Dreamstone Block",
+  "b": "Aqua Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 28
+ },
+ {
+  "result": "Comet Shirt",
+  "a": "Starseed",
+  "b": "For Sale Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 29
+ },
+ {
+  "result": "Cutaway Building",
+  "a": "Western Building",
+  "b": "Tenement Building",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Cutting Board",
+  "a": "Diving Board",
+  "b": "Wooden Table",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 28
+ },
+ {
+  "result": "Dark Purple Block",
+  "a": "Grimstone",
+  "b": "Purple Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 26
+ },
+ {
+  "result": "Display Box",
+  "a": "Glass Block",
+  "b": "Music Box",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 45
+ },
+ {
+  "result": "Dress with Smock",
+  "a": "Stripey Wallpaper",
+  "b": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 64
+ },
+ {
+  "result": "Ducky Pajama Pants",
+  "a": "Rubber Ducky",
+  "b": "Dreamstone Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 46
+ },
+ {
+  "result": "Easter Island Head",
+  "a": "Magic Egg",
+  "b": "Granite Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Emerald Block",
+  "a": "Acid",
+  "b": "Crystal Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 135
+ },
+ {
+  "result": "Face Bandana",
+  "a": "Polka Dot Block",
+  "b": "Pastel Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Fuzzy Bikini Top",
+  "a": "Brown Block",
+  "b": "Outie Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Ghost Jar",
+  "a": "Amphora",
+  "b": "Aqua Cave Crystal",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 38
+ },
+ {
+  "result": "Hippie Sandals",
+  "a": "Magic Egg",
+  "b": "Wall Like An Egyptian",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Hospital Bed",
+  "a": "Bed",
+  "b": "Screen Door",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Igneous Rock",
+  "a": "Ocean Rock",
+  "b": "Swiss Cheese Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Innie Block",
+  "a": "Bubble Wrap",
+  "b": "Pastel Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Jail Door",
+  "a": "Iron Bars",
+  "b": "Portcullis",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Kansas Pigtails",
+  "a": "Pigtails",
+  "b": "Kansas Curls",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Lollipop",
+  "a": "Purple Block",
+  "b": "Blueberry",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Lollipop Garden",
+  "a": "Poppy",
+  "b": "Sugar Cane",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Long Full Bangs",
+  "a": "Long Black Hair",
+  "b": "Long Black Bangs",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Marble Block",
+  "a": "Granite Block",
+  "b": "Dreamstone Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 46
+ },
+ {
+  "result": "Monocle",
+  "a": "Music Box",
+  "b": "Window",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Neon Lights",
+  "a": "Glass Block",
+  "b": "Purple Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 26
+ },
+ {
+  "result": "Number",
+  "a": "Deep Rock",
+  "b": "Blue Glass Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Number Block",
+  "a": "Exclamation Sign",
+  "b": "Pastel Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Orange Stuff",
+  "a": "Coral",
+  "b": "Orange Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Palm Tree",
+  "a": "Wall Like An Egyptian",
+  "b": "Pastel Green Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 28
+ },
+ {
+  "result": "Pastel Blue Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Blue Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 17
+ },
+ {
+  "result": "Pastel Purple Block",
+  "a": "Magic Egg",
+  "b": "Purple Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 20
+ },
+ {
+  "result": "Path Marker",
+  "a": "Rustic Fence",
+  "b": "Exclamation Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 29
+ },
+ {
+  "result": "Ponytail",
+  "a": "Rustic Fence",
+  "b": "School Desk",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 40
+ },
+ {
+  "result": "Poodle Skirt",
+  "a": "Das Red Balloon",
+  "b": "Dreamstone Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Potted Daisy",
+  "a": "Amphora",
+  "b": "Daisy",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Purple Bikini Top",
+  "a": "Purple Block",
+  "b": "Rose",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Purple Mohawk",
+  "a": "Picket Fence",
+  "b": "Purple Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Purple Stuff",
+  "a": "Coral",
+  "b": "Purple Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Purple Thong",
+  "a": "Purple Block",
+  "b": "Danger Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Puzzle Brick",
+  "a": "Outie Block",
+  "b": "Evil Bricks",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 25
+ },
+ {
+  "result": "Race Start Flag",
+  "a": "Blue Star Wallpaper",
+  "b": "Pointy Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Rainbow Block",
+  "a": "Purple Block",
+  "b": "Orange Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 28
+ },
+ {
+  "result": "Rice",
+  "a": "Hedge",
+  "b": "Viney Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Ruby Block",
+  "a": "Dreamstone Block",
+  "b": "Crystal Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 123
+ },
+ {
+  "result": "Rusted Chainlink Fence",
+  "a": "Rustic Fence",
+  "b": "Mutated",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 30
+ },
+ {
+  "result": "Saloon Doors",
+  "a": "Western Building",
+  "b": "Door",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Sheet Music: Flat Bass",
+  "a": "Sheet Music: Bass Note",
+  "b": "Rock",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 25
+ },
+ {
+  "result": "Sheet Music: Sharp Bass",
+  "a": "Sheet Music: Bass Note",
+  "b": "Death Spikes",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 32
+ },
+ {
+  "result": "Showgirl Headdress",
+  "a": "Blue Star Wallpaper",
+  "b": "Portcullis",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 34
+ },
+ {
+  "result": "Showgirl Leggings",
+  "a": "Blue Star Wallpaper",
+  "b": "Lattice Background",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 33
+ },
+ {
+  "result": "Sorcerer Stone",
+  "a": "Granite Block",
+  "b": "Googly-Eyed Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Space Connector",
+  "a": "Copper Plumbing",
+  "b": "Gargoyle",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 43
+ },
+ {
+  "result": "Starchild Makeup",
+  "a": "Blue Star Wallpaper",
+  "b": "Checker Wallpaper",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 29
+ },
+ {
+  "result": "Statue",
+  "a": "Tangram Block",
+  "b": "Ancient Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Steam Bellows",
+  "a": "Filigreed Jade Block",
+  "b": "Leaf Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 59
+ },
+ {
+  "result": "Steam Door",
+  "a": "Draped Filigreed Jade Block",
+  "b": "Barn Door",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Steam Tubes",
+  "a": "Filigreed Jade Block",
+  "b": "Mission Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Steel Block",
+  "a": "Purple Block",
+  "b": "Portcullis",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 35
+ },
+ {
+  "result": "Stinky Bucket",
+  "a": "Swiss Cheese Block",
+  "b": "Barrel",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 32
+ },
+ {
+  "result": "Sushi Knife",
+  "a": "Twisted Spikes",
+  "b": "Iron Bars",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 39
+ },
+ {
+  "result": "Table Lamp",
+  "a": "Blue Star Wallpaper",
+  "b": "Wooden Table",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Telephone",
+  "a": "Music Box",
+  "b": "Black Block",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Toxic Waste Barrel",
+  "a": "Acid",
+  "b": "Barrel",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 46
+ },
+ {
+  "result": "Velvet Rope",
+  "a": "Copper Plumbing",
+  "b": "Big Old Sideways Arrow",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 40
+ },
+ {
+  "result": "Water Balloon",
+  "a": "Das Red Balloon",
+  "b": "Water Bucket",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Western Banner",
+  "a": "Western Building",
+  "b": "Sign",
+  "tier": 9,
+  "note": "",
+  "legacy": false,
+  "rarity": 14
+ },
+ {
+  "result": "Zombie Sign",
+  "a": "Ruined Sign",
+  "b": "Mutated",
+  "tier": 9,
+  "note": "",
+  "legacy": true,
+  "rarity": 43
+ },
+ {
+  "result": "Adventure Item - Key",
+  "a": "Wall Like An Egyptian",
+  "b": "Jail Door",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 64
+ },
+ {
+  "result": "Adventure Item - Rope",
+  "a": "Wall Like An Egyptian",
+  "b": "Velvet Rope",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 62
+ },
+ {
+  "result": "Battle Pet Cage",
+  "a": "Steam Door",
+  "b": "Iron Bars",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 79
+ },
+ {
+  "result": "Bee Hair Pin",
+  "a": "Path Marker",
+  "b": "Tiger Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Black Braids",
+  "a": "Dark Blue Block",
+  "b": "Dark Purple Block",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 48
+ },
+ {
+  "result": "Blue Wristband",
+  "a": "Race Start Flag",
+  "b": "Blueberry",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 34
+ },
+ {
+  "result": "Bookcase",
+  "a": "Rainbow Block",
+  "b": "Dresser",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Boombox",
+  "a": "Steel Block",
+  "b": "Black Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 39
+ },
+ {
+  "result": "Buzz Cut Hair",
+  "a": "Black Block",
+  "b": "Cutting Board",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Cardboard Egg",
+  "a": "Magic Egg",
+  "b": "Igneous Rock",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 999
+ },
+ {
+  "result": "Carrot Pants",
+  "a": "Orange Stuff",
+  "b": "Green Stuff",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 67
+ },
+ {
+  "result": "Checkpoint",
+  "a": "Cloudstone Block",
+  "b": "Bubble Wrap",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Chemsynth Tank",
+  "a": "Ghost Jar",
+  "b": "Water Balloon",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 68
+ },
+ {
+  "result": "Clouds",
+  "a": "Cloudstone Block",
+  "b": "Glass Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 35
+ },
+ {
+  "result": "Comet Pants",
+  "a": "Starseed",
+  "b": "Puzzle Brick",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 35
+ },
+ {
+  "result": "Cottage Doorway",
+  "a": "Jail Door",
+  "b": "Green Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Couch",
+  "a": "Hospital Bed",
+  "b": "Stripey Wallpaper",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Cowboy Hat",
+  "a": "Sand",
+  "b": "Big Old Up Arrow",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 23
+ },
+ {
+  "result": "Crazy Purple Hair",
+  "a": "Sheet Music: Sharp Bass",
+  "b": "Coral",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Date",
+  "a": "Palm Tree",
+  "b": "Sugar Cane",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Display Block",
+  "a": "Display Box",
+  "b": "Steel Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 80
+ },
+ {
+  "result": "Donation Box",
+  "a": "Display Box",
+  "b": "Pastel Purple Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 65
+ },
+ {
+  "result": "Drumkit",
+  "a": "Toxic Waste Barrel",
+  "b": "Sheet Music: Drums",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 59
+ },
+ {
+  "result": "Ducky Pajama Top",
+  "a": "Rubber Ducky",
+  "b": "Cloudstone Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Emerald Necklace",
+  "a": "Emerald Block",
+  "b": "Climbing Vine",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 165
+ },
+ {
+  "result": "Fairy Bread Block",
+  "a": "Rainbow Block",
+  "b": "Wheat",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Farmgirl Hair",
+  "a": "Velvet Rope",
+  "b": "Poppy",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 46
+ },
+ {
+  "result": "FC Jersey",
+  "a": "Purple Stuff",
+  "b": "Dark Red Block",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 52
+ },
+ {
+  "result": "Fire Superpower Card",
+  "a": "Card Block",
+  "b": "Red Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Firefighter Helmet - Yellow",
+  "a": "Big Old Up Arrow",
+  "b": "Orange Block",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 31
+ },
+ {
+  "result": "Football Helmet",
+  "a": "Jail Door",
+  "b": "Pastel Orange Wallpaper",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 62
+ },
+ {
+  "result": "Fuzzy Bikini Bottom",
+  "a": "Brown Block",
+  "b": "Innie Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 34
+ },
+ {
+  "result": "g-Virus Info Sign",
+  "a": "Number Block",
+  "b": "Telephone",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 67
+ },
+ {
+  "result": "Ghost Trap",
+  "a": "Ghost Jar",
+  "b": "Military Radio",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 74
+ },
+ {
+  "result": "Glowy Block",
+  "a": "Neon Lights",
+  "b": "Cutaway Building",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Golden Block",
+  "a": "Steel Block",
+  "b": "Yellow Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Growsaber",
+  "a": "Crystal Block",
+  "b": "Neon Lights",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Gruesome Marker",
+  "a": "Path Marker",
+  "b": "Mutated",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 39
+ },
+ {
+  "result": "Hot Pink Highlights",
+  "a": "Neon Lights",
+  "b": "Black Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Ice",
+  "a": "Cloudstone Block",
+  "b": "Glass Pane",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Ice Superpower Card",
+  "a": "Card Block",
+  "b": "Aqua Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Infected Door",
+  "a": "Saloon Doors",
+  "b": "Mutated",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 24
+ },
+ {
+  "result": "Jellyfish",
+  "a": "Neon Lights",
+  "b": "Climbing Vine",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 56
+ },
+ {
+  "result": "Jetpack",
+  "a": "Lava",
+  "b": "Steel Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Jungle Fern",
+  "a": "Palm Tree",
+  "b": "Dark Green Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 40
+ },
+ {
+  "result": "Ladder",
+  "a": "Big Old Up Arrow",
+  "b": "Wooden Platform",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 26
+ },
+ {
+  "result": "Lightning Superpower Card",
+  "a": "Card Block",
+  "b": "Yellow Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Magic Bacon Wallpaper",
+  "a": "Rainbow Block",
+  "b": "House Entrance",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 38
+ },
+ {
+  "result": "Mailbox",
+  "a": "Steel Block",
+  "b": "Big Old Up Arrow",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 57
+ },
+ {
+  "result": "Makeup",
+  "a": "Purple Stuff",
+  "b": "Pastel Pink Flower Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Marquee Block",
+  "a": "Gem Sign",
+  "b": "Neon Lights",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Med-A-Check",
+  "a": "Toxic Waste Barrel",
+  "b": "Screen Door",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Muscle Suit",
+  "a": "Western Banner",
+  "b": "Pastel Yellow Flower Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 22
+ },
+ {
+  "result": "Muscle Superpower Card",
+  "a": "Card Block",
+  "b": "Green Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Onisim's Genie",
+  "a": "Galactic Starseed",
+  "b": "Table Lamp",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 74
+ },
+ {
+  "result": "Pacifier",
+  "a": "Happy Unicorn Block",
+  "b": "Pastel Blue Flower Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 67
+ },
+ {
+  "result": "Paint Bucket",
+  "a": "Dark Purple Block",
+  "b": "Dark Yellow Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Password Door",
+  "a": "Jail Door",
+  "b": "Steel Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 77
+ },
+ {
+  "result": "Pastel Dress - Blue",
+  "a": "Magic Egg",
+  "b": "Pastel Blue Flower Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 18
+ },
+ {
+  "result": "Pastel Purple Flower Block",
+  "a": "Magic Egg",
+  "b": "Pastel Purple Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 21
+ },
+ {
+  "result": "Pepper Tree",
+  "a": "Palm Tree",
+  "b": "Apple",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Pillar",
+  "a": "Marble Block",
+  "b": "Ancient Stone Gate",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "Pinball Bumper",
+  "a": "Blue Star Wallpaper",
+  "b": "Steel Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Pink Hair Bow",
+  "a": "Pastel Pink Flower Block",
+  "b": "Bubble Gum",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 29
+ },
+ {
+  "result": "Plate Mail",
+  "a": "Portcullis",
+  "b": "Steel Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Porthole",
+  "a": "Space Connector",
+  "b": "Window",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Prehistoric Palm",
+  "a": "Palm Tree",
+  "b": "Cactus",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 45
+ },
+ {
+  "result": "Preppy Blonde Hair",
+  "a": "Churro Block",
+  "b": "Number Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 24
+ },
+ {
+  "result": "Race End Flag",
+  "a": "Race Start Flag",
+  "b": "Checker Wallpaper",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 33
+ },
+ {
+  "result": "Rainbow Wings",
+  "a": "Ruby Block",
+  "b": "Emerald Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 258
+ },
+ {
+  "result": "Red Sportsball Jersey",
+  "a": "Big Old Up Arrow",
+  "b": "White Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 28
+ },
+ {
+  "result": "Ref's Jersey",
+  "a": "Checker Wallpaper",
+  "b": "Card Block",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 44
+ },
+ {
+  "result": "Robot Wants Dubstep",
+  "a": "Note Block",
+  "b": "Steel Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 65
+ },
+ {
+  "result": "Rockin' Headband",
+  "a": "Velvet Rope",
+  "b": "Sheet Music: Sharp Bass",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Roulette Wheel",
+  "a": "Card Block",
+  "b": "Cuzco Wall Mount",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Safari Jacket",
+  "a": "Window Curtains",
+  "b": "Path Marker",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 40
+ },
+ {
+  "result": "Science Station",
+  "a": "Toxic Waste Barrel",
+  "b": "Military Radio",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 82
+ },
+ {
+  "result": "Sequoia Tree",
+  "a": "Palm Tree",
+  "b": "Wooden Background",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 32
+ },
+ {
+  "result": "Sheet Music: Repeat Begin",
+  "a": "Sheet Music: Blank",
+  "b": "Race Start Flag",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Sheriff's Vest",
+  "a": "Jail Door",
+  "b": "Blue Star Wallpaper",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 60
+ },
+ {
+  "result": "Shop Sign",
+  "a": "Western Banner",
+  "b": "Pastel Blue Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 30
+ },
+ {
+  "result": "Sink",
+  "a": "Marble Block",
+  "b": "Water Bucket",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 58
+ },
+ {
+  "result": "Soda Jetpack",
+  "a": "Bubble Wrap",
+  "b": "Toxic Waste Barrel",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 60
+ },
+ {
+  "result": "Solar Panel",
+  "a": "Potted Daisy",
+  "b": "Glass Pane",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 33
+ },
+ {
+  "result": "Space Suit",
+  "a": "Innie Block",
+  "b": "Outie Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Spaceman Pants",
+  "a": "Asteroid",
+  "b": "Starseed",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 64
+ },
+ {
+  "result": "Spirit Board",
+  "a": "Puzzle Brick",
+  "b": "Cutting Board",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Sports Bra",
+  "a": "Race Start Flag",
+  "b": "Outie Block",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Stage Support",
+  "a": "Sheet Music: Flat Bass",
+  "b": "Wrought-Iron Fence",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Steam Collector",
+  "a": "Barrel",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Steam Crossover",
+  "a": "Lattice Background",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Steam Funnel",
+  "a": "Big Old Sideways Arrow",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Steam Funnel - Down",
+  "a": "Big Old Down Arrow",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Steam Funnel - Up",
+  "a": "Big Old Up Arrow",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 58
+ },
+ {
+  "result": "Steam Gear",
+  "a": "Asteroid",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "Steam Lifter Piston",
+  "a": "Viney Wallpaper",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Steam Pipe",
+  "a": "Copper Plumbing",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "Steam Piston",
+  "a": "Viney Block",
+  "b": "Steam Tubes",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Steam Riser Bellows",
+  "a": "Steam Bellows",
+  "b": "Big Old Up Arrow",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 81
+ },
+ {
+  "result": "Steel Girder",
+  "a": "Steel Block",
+  "b": "Lattice Background",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Streetlamp",
+  "a": "Neon Lights",
+  "b": "Plumbing",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Surg-E",
+  "a": "Puzzle Brick",
+  "b": "Hospital Bed",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 56
+ },
+ {
+  "result": "Tank Top",
+  "a": "Stone Wall",
+  "b": "Jail Door",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Television",
+  "a": "Olde Timey Radio",
+  "b": "Saloon Doors",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 29
+ },
+ {
+  "result": "The Darkness",
+  "a": "Steel Block",
+  "b": "Evil Bricks",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 40
+ },
+ {
+  "result": "Transmatter Field",
+  "a": "Starseed",
+  "b": "Display Box",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 55
+ },
+ {
+  "result": "Unicorn Hair",
+  "a": "Rainbow Block",
+  "b": "Picket Fence",
+  "tier": 10,
+  "note": "",
+  "legacy": true,
+  "rarity": 45
+ },
+ {
+  "result": "Writing Desk",
+  "a": "Cutting Board",
+  "b": "Pencil",
+  "tier": 10,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Adventure Checkpoint",
+  "a": "Checkpoint",
+  "b": "Happy Joy Plaque",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 45
+ },
+ {
+  "result": "Adventure Item - Banana",
+  "a": "Wall Like An Egyptian",
+  "b": "Prehistoric Palm",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 67
+ },
+ {
+  "result": "Adventure Item - Golden Idol",
+  "a": "Wall Like An Egyptian",
+  "b": "Golden Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "Adventure Rope Piton",
+  "a": "Adventure Item - Rope",
+  "b": "Climbing Wall",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 94
+ },
+ {
+  "result": "Air Conditioner",
+  "a": "Air Vent",
+  "b": "Solar Panel",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Air Robinsons",
+  "a": "Race End Flag",
+  "b": "Bubble Wrap",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Aqua Wallpaper",
+  "a": "Aqua Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 43
+ },
+ {
+  "result": "Art Wall",
+  "a": "Magic Bacon Wallpaper",
+  "b": "Rainbow Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 66
+ },
+ {
+  "result": "Audio Rack",
+  "a": "Steam Crossover",
+  "b": "Military Radio",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Backwards Ballcap",
+  "a": "Wooden Platform",
+  "b": "Donation Box",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Baneful Mask",
+  "a": "The Darkness",
+  "b": "Plumbing",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 58
+ },
+ {
+  "result": "Basketball Hoop",
+  "a": "Adventure Item - Rope",
+  "b": "Streetlamp",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 106
+ },
+ {
+  "result": "Battle Leash",
+  "a": "Battle Pet Cage",
+  "b": "Gem Sign",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 100
+ },
+ {
+  "result": "Beanbag",
+  "a": "Couch",
+  "b": "Bubble Wrap",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 55
+ },
+ {
+  "result": "Black Beret",
+  "a": "The Darkness",
+  "b": "Jellyfish",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 96
+ },
+ {
+  "result": "Black Espadrille",
+  "a": "Wooden Platform",
+  "b": "The Darkness",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 44
+ },
+ {
+  "result": "Black Eye Drops",
+  "a": "Eye Cleaning Solution",
+  "b": "The Darkness",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 65
+ },
+ {
+  "result": "Black Hair Dye",
+  "a": "The Darkness",
+  "b": "Shampoo",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 62
+ },
+ {
+  "result": "Black Wallpaper",
+  "a": "Black Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Black-Rimmed Glasses",
+  "a": "The Darkness",
+  "b": "Glass Pane",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Blackrock Wall",
+  "a": "The Darkness",
+  "b": "Lava Rock",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Blue Mailbox",
+  "a": "Mailbox",
+  "b": "Blue Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Blue Wallpaper",
+  "a": "Blue Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Brown Wallpaper",
+  "a": "Brown Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Bushy Beard",
+  "a": "Bush",
+  "b": "Sequoia Tree",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Butterfly Hair Pin",
+  "a": "Path Marker",
+  "b": "Robot Wants Dubstep",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 94
+ },
+ {
+  "result": "Camo Pants",
+  "a": "Prehistoric Palm",
+  "b": "Cliffside",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Cave Entrance",
+  "a": "The Darkness",
+  "b": "Cliffside",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Caveman Club",
+  "a": "Sequoia Tree",
+  "b": "Cutaway Building",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 55
+ },
+ {
+  "result": "Checkered Dress",
+  "a": "Race End Flag",
+  "b": "Checker Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Chemsynth Solvent",
+  "a": "Chemsynth Tank",
+  "b": "Shampoo",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "Chicken",
+  "a": "Rubber Ducky",
+  "b": "Clouds",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 58
+ },
+ {
+  "result": "Coffee Maker",
+  "a": "Science Station",
+  "b": "Exclamation Sign",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 91
+ },
+ {
+  "result": "Command - Improved Shot",
+  "a": "Boombox",
+  "b": "Military Radio",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Cosmic Power - Comet Strike",
+  "a": "Galactic Starseed",
+  "b": "Lightning Superpower Card",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 89
+ },
+ {
+  "result": "Cosmic Power - Lunar Barrier",
+  "a": "Galactic Starseed",
+  "b": "Muscle Superpower Card",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 88
+ },
+ {
+  "result": "Cosmic Power - Nebula Gas",
+  "a": "Galactic Starseed",
+  "b": "Ice Superpower Card",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 88
+ },
+ {
+  "result": "Cosmic Power - Star Burst",
+  "a": "Galactic Starseed",
+  "b": "Fire Superpower Card",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 87
+ },
+ {
+  "result": "Cybernetic Arm",
+  "a": "Steel Girder",
+  "b": "Boombox",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 89
+ },
+ {
+  "result": "Diamond Ring",
+  "a": "Golden Block",
+  "b": "Crystal Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 141
+ },
+ {
+  "result": "Disco Ball",
+  "a": "Window",
+  "b": "Boombox",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 45
+ },
+ {
+  "result": "Display Shelf",
+  "a": "Bookcase",
+  "b": "Writing Desk",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 78
+ },
+ {
+  "result": "Diving Board Support",
+  "a": "Diving Board",
+  "b": "Stage Support",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Elvish Longbow",
+  "a": "Ladder",
+  "b": "Big Old Sideways Arrow",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 39
+ },
+ {
+  "result": "Fashionable Dress",
+  "a": "Marquee Block",
+  "b": "Jade Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Festivus Pole",
+  "a": "Checkpoint",
+  "b": "Wooden Platform",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 46
+ },
+ {
+  "result": "Fire Escape",
+  "a": "Steel Girder",
+  "b": "Ladder",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 76
+ },
+ {
+  "result": "Fireplace",
+  "a": "Evil Bricks",
+  "b": "Golden Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 46
+ },
+ {
+  "result": "Fishbowl",
+  "a": "Ice",
+  "b": "Wooden Window",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 40
+ },
+ {
+  "result": "Fishing Rod",
+  "a": "Adventure Item - Rope",
+  "b": "Sequoia Tree",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 94
+ },
+ {
+  "result": "Fishnet Stockings",
+  "a": "The Darkness",
+  "b": "Boombox",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 79
+ },
+ {
+  "result": "Flipping Coin",
+  "a": "Golden Block",
+  "b": "Sheet Music: Drums",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Flower Checkpoint",
+  "a": "Flowery Wallpaper",
+  "b": "Checkpoint",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Gold Chain",
+  "a": "Golden Block",
+  "b": "Climbing Vine",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Golden Sword",
+  "a": "Golden Block",
+  "b": "Picket Fence",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 58
+ },
+ {
+  "result": "Green Wallpaper",
+  "a": "Green Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 43
+ },
+ {
+  "result": "Grey Wallpaper",
+  "a": "Grey Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Growbans",
+  "a": "The Darkness",
+  "b": "Window",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 46
+ },
+ {
+  "result": "GrowBeats Headphones",
+  "a": "Boombox",
+  "b": "Note Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 69
+ },
+ {
+  "result": "Guestbook",
+  "a": "Bookcase",
+  "b": "Shop Sign",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Hanging Guytrap",
+  "a": "Magic Bacon Wallpaper",
+  "b": "Rose",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Happy Sun Shirt",
+  "a": "Solar Panel",
+  "b": "Orange Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Helmet Of Darkness",
+  "a": "Starseed",
+  "b": "The Darkness",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 50
+ },
+ {
+  "result": "High Heels",
+  "a": "Stage Support",
+  "b": "Jade Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "High Tech Block",
+  "a": "Robot Wants Dubstep",
+  "b": "Grey Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 69
+ },
+ {
+  "result": "High Tech Wall",
+  "a": "Robot Wants Dubstep",
+  "b": "Black Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 69
+ },
+ {
+  "result": "Ice Sculptures",
+  "a": "Ice",
+  "b": "Glass Block",
+  "tier": 11,
+  "note": "ต้องมีหัวใจ Growch ขนาด 6",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Jungle Pillar",
+  "a": "Pillar",
+  "b": "Ancient Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 84
+ },
+ {
+  "result": "Knight Helmet",
+  "a": "Grimstone",
+  "b": "Steel Girder",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 57
+ },
+ {
+  "result": "Locked Adventure Door",
+  "a": "Adventure Item - Key",
+  "b": "Barn Door",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 73
+ },
+ {
+  "result": "Mega Rock Speaker",
+  "a": "Boombox",
+  "b": "Sheet Music: Flat Piano",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Microwave",
+  "a": "Television",
+  "b": "Toxic Waste Barrel",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Movie Camera",
+  "a": "Porthole",
+  "b": "Space Connector",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 92
+ },
+ {
+  "result": "Ninja Mask",
+  "a": "The Darkness",
+  "b": "Black Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Ninja Slippers",
+  "a": "The Darkness",
+  "b": "Brown Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Ninja Tights",
+  "a": "The Darkness",
+  "b": "Purple Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 59
+ },
+ {
+  "result": "Ninja Vest",
+  "a": "The Darkness",
+  "b": "Blue Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 55
+ },
+ {
+  "result": "Orange Wallpaper",
+  "a": "Orange Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Pastel Bunny Block",
+  "a": "Magic Egg",
+  "b": "Clouds",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Pastel Dress - Purple",
+  "a": "Pastel Purple Flower Block",
+  "b": "Magic Egg",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 22
+ },
+ {
+  "result": "Pastel Tie",
+  "a": "Magic Egg",
+  "b": "Ladder",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 27
+ },
+ {
+  "result": "Phone Booth",
+  "a": "Password Door",
+  "b": "Amber Glass",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 80
+ },
+ {
+  "result": "Pinball Sproinger",
+  "a": "Pinball Bumper",
+  "b": "Mushroom",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 56
+ },
+ {
+  "result": "Pith Helmet",
+  "a": "Pillar",
+  "b": "Sandstone",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 81
+ },
+ {
+  "result": "Puffy Orange Jacket",
+  "a": "Clouds",
+  "b": "Orange Stuff",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 66
+ },
+ {
+  "result": "Purple Wallpaper",
+  "a": "Purple Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 57
+ },
+ {
+  "result": "Red Sun Dress",
+  "a": "Solar Panel",
+  "b": "Red Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 37
+ },
+ {
+  "result": "Red Wallpaper",
+  "a": "Red Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Rhinestone Evening Dress",
+  "a": "Marquee Block",
+  "b": "Sandstone",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 65
+ },
+ {
+  "result": "Sheet Music: Repeat End",
+  "a": "Sheet Music: Blank",
+  "b": "Race End Flag",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Showgirl Top",
+  "a": "Blue Star Wallpaper",
+  "b": "Ice",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 48
+ },
+ {
+  "result": "Simple Purple Dress",
+  "a": "Pastel Purple Block",
+  "b": "Pastel Purple Flower Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Snowball",
+  "a": "Ice",
+  "b": "Water Bucket",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 42
+ },
+ {
+  "result": "Snowy Rocks",
+  "a": "Ice",
+  "b": "Rock",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 31
+ },
+ {
+  "result": "Spirit Storage Unit",
+  "a": "Adventure Item - Key",
+  "b": "Ancient Stone Gate",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 81
+ },
+ {
+  "result": "Sporty Goal",
+  "a": "Adventure Item - Rope",
+  "b": "Space Connector",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 105
+ },
+ {
+  "result": "Starship Console Panel",
+  "a": "Science Station",
+  "b": "Starship Wall",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 83
+ },
+ {
+  "result": "Starship Deck Ladders",
+  "a": "Ladder",
+  "b": "Starship Floor Tile",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 27
+ },
+ {
+  "result": "Starship Floor Grill",
+  "a": "Steel Girder",
+  "b": "Starship Floor Tile",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Starship Light Wall",
+  "a": "Streetlamp",
+  "b": "Starship Wall",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 45
+ },
+ {
+  "result": "Starship Porthole",
+  "a": "Porthole",
+  "b": "Starship Floor Tile",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Steam Revolver",
+  "a": "Roulette Wheel",
+  "b": "Steam Tubes",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Steam Valve",
+  "a": "Display Block",
+  "b": "Big Old Sideways Arrow",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 93
+ },
+ {
+  "result": "Steampunk Corset",
+  "a": "Steam Riser Bellows",
+  "b": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 135
+ },
+ {
+  "result": "Steampunk Skirt",
+  "a": "Steam Lifter Piston",
+  "b": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 104
+ },
+ {
+  "result": "Steampunk Waistcoat",
+  "a": "Steam Gear",
+  "b": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 144
+ },
+ {
+  "result": "Sunken Anchor",
+  "a": "Steel Girder",
+  "b": "Deep Rock",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Theater Seat",
+  "a": "Couch",
+  "b": "Martian Soil",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Traffic Barricade",
+  "a": "Table Lamp",
+  "b": "Ladder",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Transdimensional Vaporizer Ray",
+  "a": "Transmatter Field",
+  "b": "Air Duct",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 70
+ },
+ {
+  "result": "Treasure Chest",
+  "a": "Golden Block",
+  "b": "Dresser",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 55
+ },
+ {
+  "result": "Undercut Hair",
+  "a": "The Darkness",
+  "b": "Death Spikes",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Unearthly Chemical",
+  "a": "Starseed",
+  "b": "Glowy Block",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 59
+ },
+ {
+  "result": "Venus Guytrap",
+  "a": "Magic Bacon Wallpaper",
+  "b": "Daisy",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Wedding Headdress",
+  "a": "Portcullis",
+  "b": "Golden Block",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 57
+ },
+ {
+  "result": "Weeping Willow",
+  "a": "Sequoia Tree",
+  "b": "Weeping Willow Branch",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "White Wallpaper",
+  "a": "White Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Winterfest Checkpoint",
+  "a": "Ice",
+  "b": "Checkpoint",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Wizard Hats",
+  "a": "Bookcase",
+  "b": "Dreamstone Block",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Yellow Wallpaper",
+  "a": "Yellow Block",
+  "b": "Magic Bacon Wallpaper",
+  "tier": 11,
+  "note": "",
+  "legacy": false,
+  "rarity": 44
+ },
+ {
+  "result": "Yeti Hat",
+  "a": "Twisted Spikes",
+  "b": "Ice",
+  "tier": 11,
+  "note": "",
+  "legacy": true,
+  "rarity": 43
+ },
+ {
+  "result": "Achievement Block",
+  "a": "Art Wall",
+  "b": "Wood Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 68
+ },
+ {
+  "result": "Adventure Barrier",
+  "a": "Wood Block",
+  "b": "Traffic Barricade",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 52
+ },
+ {
+  "result": "Adventure Item - Crystal Goblet",
+  "a": "Wall Like An Egyptian",
+  "b": "Fishbowl",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 62
+ },
+ {
+  "result": "Adventure Item - Torch",
+  "a": "Wall Like An Egyptian",
+  "b": "Fireplace",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 68
+ },
+ {
+  "result": "Adventure Pedestal",
+  "a": "Adventure Item - Golden Idol",
+  "b": "Cave Platform",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 70
+ },
+ {
+  "result": "Adventure's End",
+  "a": "Adventure Checkpoint",
+  "b": "Race End Flag",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 78
+ },
+ {
+  "result": "Angry Adventure Gorilla",
+  "a": "Adventure Item - Banana",
+  "b": "Stalagmite",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 76
+ },
+ {
+  "result": "Astronaut Pack",
+  "a": "Traffic Barricade",
+  "b": "Super Crate Box",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Audio Gear",
+  "a": "Mega Rock Speaker",
+  "b": "Military Radio",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "Beehive",
+  "a": "Hanging Guytrap",
+  "b": "Pastel Orange Flower Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 52
+ },
+ {
+  "result": "Blue Portal",
+  "a": "High Tech Block",
+  "b": "Blue Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 84
+ },
+ {
+  "result": "Buckskin Hood",
+  "a": "Cave Entrance",
+  "b": "Rock Platform",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 49
+ },
+ {
+  "result": "Buckskin Jacket",
+  "a": "Cave Entrance",
+  "b": "Barrel",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 55
+ },
+ {
+  "result": "Buckskin Pants",
+  "a": "Cave Entrance",
+  "b": "Brown Block",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 48
+ },
+ {
+  "result": "Campfire",
+  "a": "Fireplace",
+  "b": "Cactus",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "Cannon",
+  "a": "Fireplace",
+  "b": "Black Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Cardboard Box",
+  "a": "Brown Wallpaper",
+  "b": "Happy Joy Plaque",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 45
+ },
+ {
+  "result": "Chalkboard",
+  "a": "Grey Wallpaper",
+  "b": "Painting: Yerfdog",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 52
+ },
+ {
+  "result": "Chandelier",
+  "a": "Fireplace",
+  "b": "Golden Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Chemsynth Catalyst",
+  "a": "Chemsynth Tank",
+  "b": "Cosmic Power - Star Burst",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 155
+ },
+ {
+  "result": "Chemsynth Stirrer",
+  "a": "Chemsynth Tank",
+  "b": "Steam Revolver",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 155
+ },
+ {
+  "result": "Clapboard",
+  "a": "Traffic Barricade",
+  "b": "Checker Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 61
+ },
+ {
+  "result": "Combat Vest",
+  "a": "Green Wallpaper",
+  "b": "Aqua Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 86
+ },
+ {
+  "result": "Comet Beanie",
+  "a": "Galactic Starseed",
+  "b": "Diving Board Support",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 121
+ },
+ {
+  "result": "Compu Panel",
+  "a": "High Tech Block",
+  "b": "Neon Lights",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 95
+ },
+ {
+  "result": "Corset",
+  "a": "Pastel Aqua Block",
+  "b": "Pinball Sproinger",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 62
+ },
+ {
+  "result": "Cosmic Lenses",
+  "a": "Starseed",
+  "b": "Coffee Maker",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 101
+ },
+ {
+  "result": "Cosmic Skirt",
+  "a": "Starseed",
+  "b": "Hanging Guytrap",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 51
+ },
+ {
+  "result": "Crimson Eagle Wings",
+  "a": "Red Wallpaper",
+  "b": "Blue Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 95
+ },
+ {
+  "result": "Cuddly Bunny",
+  "a": "Magic Egg",
+  "b": "Fishbowl",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 41
+ },
+ {
+  "result": "Curly Hair",
+  "a": "Stone Wall",
+  "b": "Blackrock Wall",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Aqua Wallpaper",
+  "a": "Black Wallpaper",
+  "b": "Aqua Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Blue Wallpaper",
+  "a": "Blackrock Wall",
+  "b": "Dark Blue Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 64
+ },
+ {
+  "result": "Dark Brown Wallpaper",
+  "a": "Black Wallpaper",
+  "b": "Brown Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Green Wallpaper",
+  "a": "Blackrock Wall",
+  "b": "Dark Green Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Dark Grey Wallpaper",
+  "a": "Black Wallpaper",
+  "b": "Grey Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Orange Wallpaper",
+  "a": "Black Wallpaper",
+  "b": "Orange Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Purple Wallpaper",
+  "a": "Black Wallpaper",
+  "b": "Purple Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Red Wallpaper",
+  "a": "Blackrock Wall",
+  "b": "Red Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 84
+ },
+ {
+  "result": "Dark Yellow Wallpaper",
+  "a": "Black Wallpaper",
+  "b": "Yellow Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dice Block",
+  "a": "Art Wall",
+  "b": "Grey Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 70
+ },
+ {
+  "result": "Diving Bell",
+  "a": "Fishbowl",
+  "b": "Steel Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Dragon Gate",
+  "a": "Venus Guytrap",
+  "b": "Portcullis",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 57
+ },
+ {
+  "result": "Evil Brick Background",
+  "a": "Evil Bricks",
+  "b": "Red Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Explorer's Shovel",
+  "a": "Sunken Anchor",
+  "b": "Pencil",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 59
+ },
+ {
+  "result": "Fairy Crown",
+  "a": "Grass",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Fairy Dress",
+  "a": "Aqua Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Fairy Skirt",
+  "a": "Daisy",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 48
+ },
+ {
+  "result": "Fairy Slippers",
+  "a": "Poppy",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Fairy Wand",
+  "a": "Wood Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 47
+ },
+ {
+  "result": "Fairy Wings",
+  "a": "Flowery Wallpaper",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 52
+ },
+ {
+  "result": "Fashion Purse",
+  "a": "Cave Entrance",
+  "b": "Jade Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Fire Hydrant",
+  "a": "Red Wallpaper",
+  "b": "Water Bucket",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Firefighter Boots",
+  "a": "Black Wallpaper",
+  "b": "Dark Yellow Block",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 55
+ },
+ {
+  "result": "Fish Tank",
+  "a": "Fishbowl",
+  "b": "Glass Pane",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 42
+ },
+ {
+  "result": "Flatscreen TV",
+  "a": "Black Wallpaper",
+  "b": "Television",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Foam Finger",
+  "a": "White Wallpaper",
+  "b": "Pointy Sign",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 48
+ },
+ {
+  "result": "Gateway To Adventure",
+  "a": "Aqua Wallpaper",
+  "b": "Ancient Stone Gate",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 60
+ },
+ {
+  "result": "Giant Clam",
+  "a": "Treasure Chest",
+  "b": "Deep Sand",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 56
+ },
+ {
+  "result": "Giant Red Bow",
+  "a": "Red Wallpaper",
+  "b": "Velvet Rope",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Golden Halo",
+  "a": "Yellow Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Golf Pants",
+  "a": "Purple Wallpaper",
+  "b": "Checker Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 68
+ },
+ {
+  "result": "Gothic Building",
+  "a": "Orange Wallpaper",
+  "b": "Blackrock Wall",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 89
+ },
+ {
+  "result": "Great White Shark",
+  "a": "White Wallpaper",
+  "b": "Venus Guytrap",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 85
+ },
+ {
+  "result": "Growies Cap",
+  "a": "Blue Mailbox",
+  "b": "Devilfruit",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 122
+ },
+ {
+  "result": "Gummy Bear Block - Red",
+  "a": "Sugar Cane",
+  "b": "Fireplace",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Hammer Pants",
+  "a": "Purple Wallpaper",
+  "b": "Tangram Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Hanging Snake",
+  "a": "Venus Guytrap",
+  "b": "Overgrown Vines",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 83
+ },
+ {
+  "result": "Icicles",
+  "a": "Snowy Rocks",
+  "b": "Death Spikes",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 39
+ },
+ {
+  "result": "Lemon",
+  "a": "Yellow Wallpaper",
+  "b": "Pastel Yellow Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Man U Jersey",
+  "a": "Adventure Item - Banana",
+  "b": "Red Bricks",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 74
+ },
+ {
+  "result": "Meaty Apron",
+  "a": "Chicken",
+  "b": "Brick Background",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 65
+ },
+ {
+  "result": "Moon Boots",
+  "a": "Pinball Sproinger",
+  "b": "Grey Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 60
+ },
+ {
+  "result": "Movie Screen",
+  "a": "Television",
+  "b": "Grey Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Mystery Block",
+  "a": "Steel Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 80
+ },
+ {
+  "result": "Neat Bun Hair",
+  "a": "Grimstone",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Neutron Gun",
+  "a": "Steam Collector",
+  "b": "Transmatter Field",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 102
+ },
+ {
+  "result": "Newspaper",
+  "a": "Western Banner",
+  "b": "White Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 58
+ },
+ {
+  "result": "Onion",
+  "a": "Foliage",
+  "b": "Venus Guytrap",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 59
+ },
+ {
+  "result": "Open Present Block",
+  "a": "Red Wallpaper",
+  "b": "Super Crate Box",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Open Sign",
+  "a": "Street Sign",
+  "b": "White Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 59
+ },
+ {
+  "result": "Orange Portal",
+  "a": "High Tech Wall",
+  "b": "Orange Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 78
+ },
+ {
+  "result": "Orange Shirt",
+  "a": "Orange Wallpaper",
+  "b": "Poppy",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Overalls",
+  "a": "Barrel",
+  "b": "Blue Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 64
+ },
+ {
+  "result": "Pink Pageboy",
+  "a": "Guestbook",
+  "b": "Pastel Pink Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 77
+ },
+ {
+  "result": "Plain White Tee",
+  "a": "White Wallpaper",
+  "b": "White Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 50
+ },
+ {
+  "result": "Rainbow Wig",
+  "a": "Rainbow Block",
+  "b": "Fireplace",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 74
+ },
+ {
+  "result": "Refrigerator",
+  "a": "Ice",
+  "b": "Treasure Chest",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 85
+ },
+ {
+  "result": "Rocket Pack",
+  "a": "Starseed",
+  "b": "Microwave",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 85
+ },
+ {
+  "result": "Ruby Slippers",
+  "a": "Red Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 49
+ },
+ {
+  "result": "Sack O' Joy",
+  "a": "Note Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Sarong",
+  "a": "Purple Wallpaper",
+  "b": "Golden Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 98
+ },
+ {
+  "result": "Saturday Night Vest",
+  "a": "Golden Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 86
+ },
+ {
+  "result": "Sewing Machine",
+  "a": "Movie Camera",
+  "b": "Cash Register",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 144
+ },
+ {
+  "result": "Siberian Tiger Block",
+  "a": "Snowy Rocks",
+  "b": "Tiger Block",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 44
+ },
+ {
+  "result": "Skeleton",
+  "a": "Grey Wallpaper",
+  "b": "Ice",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Slot Machine",
+  "a": "Roulette Wheel",
+  "b": "Yellow Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 95
+ },
+ {
+  "result": "Smarty Pants",
+  "a": "White Wallpaper",
+  "b": "Rainbow Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Snowmobile",
+  "a": "Mega Rock Speaker",
+  "b": "Orange Stuff",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 85
+ },
+ {
+  "result": "Space Helmet",
+  "a": "Fishbowl",
+  "b": "Checkpoint",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 82
+ },
+ {
+  "result": "Spaceman Suit",
+  "a": "Adventure Item - Golden Idol",
+  "b": "Starseed",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 73
+ },
+ {
+  "result": "Sproingy Eyes",
+  "a": "Apple",
+  "b": "Pinball Sproinger",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Star Tool",
+  "a": "Starship Console Panel",
+  "b": "Teeny Blocks",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Steam Launcher",
+  "a": "Pinball Sproinger",
+  "b": "Steam Tubes",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 92
+ },
+ {
+  "result": "Steam Organ",
+  "a": "Drumkit",
+  "b": "Steam Tubes",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 95
+ },
+ {
+  "result": "Steam Vent",
+  "a": "Air Conditioner",
+  "b": "Steam Tubes",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "Stove",
+  "a": "Lava Rock",
+  "b": "High Tech Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Stylin' Dress",
+  "a": "Flower Checkpoint",
+  "b": "Jade Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Surgical Tool",
+  "a": "High Tech Wall",
+  "b": "Biohazard Sign",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "The Adventure Begins",
+  "a": "Adventure Checkpoint",
+  "b": "Race Start Flag",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 67
+ },
+ {
+  "result": "Theater Curtain",
+  "a": "Red Wallpaper",
+  "b": "Window Curtains",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Time-Space Rupture",
+  "a": "High Tech Wall",
+  "b": "House Entrance",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 79
+ },
+ {
+  "result": "Velour Space Uniform",
+  "a": "Starseed",
+  "b": "Theater Seat",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 52
+ },
+ {
+  "result": "War Paint",
+  "a": "Tomato",
+  "b": "Fire Escape",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Wedding Dress",
+  "a": "White Wallpaper",
+  "b": "Rose",
+  "tier": 12,
+  "note": "",
+  "legacy": true,
+  "rarity": 47
+ },
+ {
+  "result": "Wetsuit Pants",
+  "a": "Black Wallpaper",
+  "b": "Yellow Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 48
+ },
+ {
+  "result": "Wetsuit Top",
+  "a": "Black Wallpaper",
+  "b": "Swiss Cheese Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "White Bellbottoms",
+  "a": "White Block",
+  "b": "Disco Ball",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 51
+ },
+ {
+  "result": "Winter Scarf",
+  "a": "Snowy Rocks",
+  "b": "Aqua Block",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 36
+ },
+ {
+  "result": "Wizard's Robe",
+  "a": "Purple Wallpaper",
+  "b": "Happy Joy Plaque",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 60
+ },
+ {
+  "result": "Zeta Reticulant Mask",
+  "a": "Military Radio",
+  "b": "Grey Wallpaper",
+  "tier": 12,
+  "note": "",
+  "legacy": false,
+  "rarity": 78
+ },
+ {
+  "result": "Action Hero Stubble",
+  "a": "Movie Screen",
+  "b": "Tiger Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 84
+ },
+ {
+  "result": "Adventure Brazier",
+  "a": "Campfire",
+  "b": "Torch",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 66
+ },
+ {
+  "result": "Adventure Idol Gate",
+  "a": "Dragon Gate",
+  "b": "Yellow Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "Apron",
+  "a": "Stove",
+  "b": "Checker Wallpaper",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 82
+ },
+ {
+  "result": "Art Deco Block",
+  "a": "Time-Space Rupture",
+  "b": "Grey Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 83
+ },
+ {
+  "result": "Blue Hardhat",
+  "a": "Beehive",
+  "b": "Pastel Blue Wallpaper",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Blue Headband",
+  "a": "Golden Halo",
+  "b": "Race Start Flag",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 73
+ },
+ {
+  "result": "Blueberry Pie",
+  "a": "Stove",
+  "b": "Blueberry",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 83
+ },
+ {
+  "result": "Bulletin Board",
+  "a": "Lattice Background",
+  "b": "Chalkboard",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 67
+ },
+ {
+  "result": "Caveman Hair",
+  "a": "Skeleton",
+  "b": "Terracotta Pot",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Cavewoman Hair",
+  "a": "Skeleton",
+  "b": "Wheat",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Chef Hat",
+  "a": "Stove",
+  "b": "Mushroom",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 74
+ },
+ {
+  "result": "Cigar",
+  "a": "Time-Space Rupture",
+  "b": "Lava Rock",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 81
+ },
+ {
+  "result": "Clouds Background",
+  "a": "Dark Grey Wallpaper",
+  "b": "Clouds",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Command - Long Shot",
+  "a": "Compu Panel",
+  "b": "Exclamation Sign",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Corn",
+  "a": "Mini Blocks",
+  "b": "Beehive",
+  "tier": 13,
+  "note": "",
+  "legacy": true,
+  "rarity": 56
+ },
+ {
+  "result": "Cow",
+  "a": "Refrigerator",
+  "b": "Brown Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 89
+ },
+ {
+  "result": "Crimefighter Mask",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dame's Fedora",
+  "a": "Time-Space Rupture",
+  "b": "Poppy",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 85
+ },
+ {
+  "result": "Dark Walnut Block",
+  "a": "Dark Brown Wallpaper",
+  "b": "Dark Brown Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Walnut Ladders",
+  "a": "Dark Brown Wallpaper",
+  "b": "Starship Deck Ladders",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dark Walnut Wall",
+  "a": "Dark Brown Wallpaper",
+  "b": "Red Wood Wall",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Dinosaur Wallpaper",
+  "a": "Dark Green Wallpaper",
+  "b": "Prehistoric Palm",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Director's Chair",
+  "a": "Theater Curtain",
+  "b": "Wooden Chair",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 64
+ },
+ {
+  "result": "E-Z Cook Oven",
+  "a": "Stove",
+  "b": "Pastel Pink Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 76
+ },
+ {
+  "result": "Eyepatch",
+  "a": "Cannon",
+  "b": "Cuzco Wall Mount",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 68
+ },
+ {
+  "result": "Fedora",
+  "a": "Time-Space Rupture",
+  "b": "Black Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 83
+ },
+ {
+  "result": "Fish Medicine",
+  "a": "Lemon",
+  "b": "Seaweed",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Flaming Skull Mask",
+  "a": "Skeleton",
+  "b": "Torch",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 75
+ },
+ {
+  "result": "Flapper Dress",
+  "a": "Time-Space Rupture",
+  "b": "Lava",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 80
+ },
+ {
+  "result": "Flapper Headband",
+  "a": "Time-Space Rupture",
+  "b": "Daisy",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 82
+ },
+ {
+  "result": "Fossil Brush",
+  "a": "Adventure Item - Torch",
+  "b": "Rice",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 91
+ },
+ {
+  "result": "Fountain",
+  "a": "Fire Hydrant",
+  "b": "Gargoyle",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 70
+ },
+ {
+  "result": "Game Block",
+  "a": "Slot Machine",
+  "b": "Roulette Wheel",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 146
+ },
+ {
+  "result": "Goatee",
+  "a": "Evil Brick Background",
+  "b": "Cuzco Wall Mount",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 65
+ },
+ {
+  "result": "Headsman's Axe",
+  "a": "Pencil",
+  "b": "Dragon Gate",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 65
+ },
+ {
+  "result": "Heroic Boots",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Heroic Tights",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Holiday Gift Box",
+  "a": "Slot Machine",
+  "b": "Treasure Chest",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 150
+ },
+ {
+  "result": "Hoop Earrings",
+  "a": "Golden Halo",
+  "b": "Poppy",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 57
+ },
+ {
+  "result": "Ion Conduit",
+  "a": "Starseed",
+  "b": "Evil Brick Background",
+  "tier": 13,
+  "note": "",
+  "legacy": true,
+  "rarity": 57
+ },
+ {
+  "result": "Laboratory",
+  "a": "Refrigerator",
+  "b": "Biohazard Sign",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 99
+ },
+ {
+  "result": "Lazy Cobra",
+  "a": "Great White Shark",
+  "b": "Sand",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 86
+ },
+ {
+  "result": "Mannequin",
+  "a": "Skeleton",
+  "b": "Barrel",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 83
+ },
+ {
+  "result": "Muscle Shirt",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Neutron Pack",
+  "a": "Flatscreen TV",
+  "b": "Military Radio",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 107
+ },
+ {
+  "result": "Oxygen Mask",
+  "a": "Fish Tank",
+  "b": "Air Vent",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 63
+ },
+ {
+  "result": "Parasol",
+  "a": "Clouds",
+  "b": "Fire Hydrant",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 89
+ },
+ {
+  "result": "Pinstripe Pants",
+  "a": "Time-Space Rupture",
+  "b": "Stripey Wallpaper",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 89
+ },
+ {
+  "result": "Pinstripe Suit",
+  "a": "Time-Space Rupture",
+  "b": "Rose",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 82
+ },
+ {
+  "result": "Pirate Hat",
+  "a": "Cannon",
+  "b": "Mushroom",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 53
+ },
+ {
+  "result": "Pocket Lighter",
+  "a": "Adventure Item - Torch",
+  "b": "Aqua Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 73
+ },
+ {
+  "result": "Red Brimmed Hat",
+  "a": "Dark Red Wallpaper",
+  "b": "Sheet Music: Sharp Sax",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 107
+ },
+ {
+  "result": "Red Formal Dress",
+  "a": "Dark Red Wallpaper",
+  "b": "Sheet Music: Flat Sax",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 100
+ },
+ {
+  "result": "Riding Comet",
+  "a": "Galactic Starseed",
+  "b": "Giant Clam",
+  "tier": 13,
+  "note": "",
+  "legacy": true,
+  "rarity": 106
+ },
+ {
+  "result": "Ripper Wings",
+  "a": "Chandelier",
+  "b": "Devil Horns",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 96
+ },
+ {
+  "result": "Rock N' Roll Wallpaper",
+  "a": "Flowery Wallpaper",
+  "b": "Campfire",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 70
+ },
+ {
+  "result": "Roshambo Block",
+  "a": "Dice Block",
+  "b": "Boulder",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Skull Wallpaper",
+  "a": "Dark Grey Wallpaper",
+  "b": "Skeleton",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Space Pants",
+  "a": "Dice Block",
+  "b": "Grey Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 74
+ },
+ {
+  "result": "Spatula",
+  "a": "Stove",
+  "b": "Picket Fence",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 88
+ },
+ {
+  "result": "Spring Crown",
+  "a": "Magic Egg",
+  "b": "Golden Halo",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 52
+ },
+ {
+  "result": "Stadium",
+  "a": "Open Sign",
+  "b": "Dark Grey Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 70
+ },
+ {
+  "result": "Starship Mess Hall Stool",
+  "a": "Dark Aqua Wallpaper",
+  "b": "Starship Wall",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Starship Mess Hall Table",
+  "a": "Dark Aqua Wallpaper",
+  "b": "Starship Light Wall",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Statue Mouth",
+  "a": "Dragon Gate",
+  "b": "Ancient Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 78
+ },
+ {
+  "result": "Steam Crank",
+  "a": "Fire Hydrant",
+  "b": "Steam Tubes",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "Steam Scrambler",
+  "a": "Dice Block",
+  "b": "Steam Tubes",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 106
+ },
+ {
+  "result": "Steam Stomper",
+  "a": "Gothic Building",
+  "b": "Big Old Down Arrow",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 102
+ },
+ {
+  "result": "Steampunk Trenchcoat",
+  "a": "Steam Vent",
+  "b": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 144
+ },
+ {
+  "result": "Straw Hat",
+  "a": "Wheat",
+  "b": "Golden Halo",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 54
+ },
+ {
+  "result": "Super Cape",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Super Eye Mask",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Super Shirt",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Super Tights",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Superhero Mask",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Superheroine Top",
+  "a": "Gateway To Adventure",
+  "b": "Rainbow Block",
+  "tier": 13,
+  "note": "สุ่ม 1 ใน 10 ชุดซูเปอร์ฮีโร่",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Tombstone",
+  "a": "Skeleton",
+  "b": "Granite Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 95
+ },
+ {
+  "result": "Tommygun",
+  "a": "Time-Space Rupture",
+  "b": "Death Spikes",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Transmog Crystal",
+  "a": "Achievement Block",
+  "b": "Purple Block",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 87
+ },
+ {
+  "result": "Victrola",
+  "a": "Time-Space Rupture",
+  "b": "Olde Timey Radio",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 94
+ },
+ {
+  "result": "Yeonnalligi",
+  "a": "Blue Portal",
+  "b": "Orange Portal",
+  "tier": 13,
+  "note": "",
+  "legacy": false,
+  "rarity": 162
+ },
+ {
+  "result": "Chemsynth Centrifuge",
+  "a": "Chemsynth Tank",
+  "b": "Steam Crank",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 158
+ },
+ {
+  "result": "Clouds Wallpaper",
+  "a": "Clouds Background",
+  "b": "Cloudstone Block",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Cosmic Rain",
+  "a": "Fountain",
+  "b": "Starseed",
+  "tier": 14,
+  "note": "",
+  "legacy": true,
+  "rarity": 80
+ },
+ {
+  "result": "Cow Cube",
+  "a": "Cow",
+  "b": "Barn Door",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 98
+ },
+ {
+  "result": "Crazy Zombie Hair",
+  "a": "Lazy Cobra",
+  "b": "Mutated",
+  "tier": 14,
+  "note": "",
+  "legacy": true,
+  "rarity": 96
+ },
+ {
+  "result": "Crowded Stadium",
+  "a": "Stadium",
+  "b": "Pastel Orange Flower Block",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 81
+ },
+ {
+  "result": "Field Grass",
+  "a": "Stadium",
+  "b": "Grass",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 72
+ },
+ {
+  "result": "Fire Hose",
+  "a": "Lazy Cobra",
+  "b": "Toilet",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 93
+ },
+ {
+  "result": "Flamethrower",
+  "a": "Rock N' Roll Wallpaper",
+  "b": "Lava Cube",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 71
+ },
+ {
+  "result": "Game Flag",
+  "a": "Game Block",
+  "b": "Race Start Flag",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 168
+ },
+ {
+  "result": "Game Goal",
+  "a": "Game Block",
+  "b": "Race End Flag",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 179
+ },
+ {
+  "result": "Game Grave",
+  "a": "Game Block",
+  "b": "Tombstone",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 241
+ },
+ {
+  "result": "Heartcastle Gate",
+  "a": "Adventure Idol Gate",
+  "b": "Heartcastle Stone",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Home Oven",
+  "a": "Pocket Lighter",
+  "b": "Air Duct",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 88
+ },
+ {
+  "result": "Leather Jacket",
+  "a": "Cow",
+  "b": "Deep Rock",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "LOL Mannequin",
+  "a": "Mannequin",
+  "b": "Happy Joy Plaque",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Magic Bell",
+  "a": "Magic Egg",
+  "b": "Victrola",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 95
+ },
+ {
+  "result": "Minotaur Mask",
+  "a": "Buffalo",
+  "b": "Deep Sand",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 90
+ },
+ {
+  "result": "Mystery Door",
+  "a": "Roshambo Block",
+  "b": "Saloon Doors",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 85
+ },
+ {
+  "result": "OMG Mannequin",
+  "a": "Mannequin",
+  "b": "Pointy Sign",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Riding Meteor",
+  "a": "Galactic Starseed",
+  "b": "Roshambo Block",
+  "tier": 14,
+  "note": "",
+  "legacy": true,
+  "rarity": 121
+ },
+ {
+  "result": "Rocket Thruster",
+  "a": "E-Z Cook Oven",
+  "b": "Big Old Up Arrow",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 98
+ },
+ {
+  "result": "SAD Mannequin",
+  "a": "Mannequin",
+  "b": "Crappy Sign",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Scoreboard",
+  "a": "Table Lamp",
+  "b": "Bulletin Board",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 91
+ },
+ {
+  "result": "Skull Launcher",
+  "a": "Tommygun",
+  "b": "Mutated",
+  "tier": 14,
+  "note": "",
+  "legacy": true,
+  "rarity": 97
+ },
+ {
+  "result": "Space Command Seat",
+  "a": "Starseed",
+  "b": "Director's Chair",
+  "tier": 14,
+  "note": "",
+  "legacy": true,
+  "rarity": 74
+ },
+ {
+  "result": "Staging Platform",
+  "a": "Game Block",
+  "b": "Mannequin",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 229
+ },
+ {
+  "result": "Steam Engine",
+  "a": "E-Z Cook Oven",
+  "b": "Steam Tubes",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 112
+ },
+ {
+  "result": "Steampunk Leggings",
+  "a": "Steam Stomper",
+  "b": "Diamond-Encrusted Draped Filigreed Jade Block",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 156
+ },
+ {
+  "result": "Tavern Sign",
+  "a": "Art Deco Block",
+  "b": "Sign",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 85
+ },
+ {
+  "result": "Toasted Face Smudges",
+  "a": "Pocket Lighter",
+  "b": "Mud Glob",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Village Background",
+  "a": "Pocket Lighter",
+  "b": "Red Wood Wall",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Village Door",
+  "a": "Pocket Lighter",
+  "b": "Barn Door",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Village Fence",
+  "a": "Pocket Lighter",
+  "b": "Rustic Fence",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Village Roof",
+  "a": "Pocket Lighter",
+  "b": "Wooden Platform",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Village Wall",
+  "a": "Pocket Lighter",
+  "b": "Barn Block",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Village Window",
+  "a": "Pocket Lighter",
+  "b": "Wooden Window",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Villager Hat",
+  "a": "Pocket Lighter",
+  "b": "Terracotta Pot",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Villager Pants",
+  "a": "Pocket Lighter",
+  "b": "Super Crate Box",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Villager Shirt",
+  "a": "Pocket Lighter",
+  "b": "Happy Joy Plaque",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Toasted Villager Shoes",
+  "a": "Pocket Lighter",
+  "b": "Crappy Sign",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "TROLL Mannequin",
+  "a": "Mannequin",
+  "b": "Danger Sign",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Weather Machine - Comet",
+  "a": "Galactic Starseed",
+  "b": "Victrola",
+  "tier": 14,
+  "note": "",
+  "legacy": true,
+  "rarity": 144
+ },
+ {
+  "result": "Whatchamacallit",
+  "a": "Laboratory",
+  "b": "Compu Panel",
+  "tier": 14,
+  "note": "",
+  "legacy": false,
+  "rarity": 194
+ },
+ {
+  "result": "Chemsynth Replicator",
+  "a": "Chemsynth Tank",
+  "b": "Crowded Stadium",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 149
+ },
+ {
+  "result": "Forge",
+  "a": "Rocket Thruster",
+  "b": "Evil Brick Background",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 145
+ },
+ {
+  "result": "Halfling House",
+  "a": "Magic Egg",
+  "b": "Toasted Village Wall",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Halfling House Door",
+  "a": "Magic Egg",
+  "b": "Toasted Village Door",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Halfling House Roof",
+  "a": "Magic Egg",
+  "b": "Toasted Village Roof",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Ice Cube",
+  "a": "Cow Cube",
+  "b": "Ice",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 128
+ },
+ {
+  "result": "Wooden Sword",
+  "a": "Tavern Sign",
+  "b": "Happy Flower Grass",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 105
+ },
+ {
+  "result": "Ye Olde Tavern Door",
+  "a": "Toasted Village Door",
+  "b": "Green Block",
+  "tier": 15,
+  "note": "",
+  "legacy": false,
+  "rarity": 0
+ },
+ {
+  "result": "Frozen DNA Fragment A",
+  "a": "Ice Cube",
+  "b": "Cuzco Wall Mount",
+  "tier": 16,
+  "note": "",
+  "legacy": false,
+  "rarity": 146
+ },
+ {
+  "result": "Frozen DNA Fragment B",
+  "a": "Ice Cube",
+  "b": "Buffalo",
+  "tier": 16,
+  "note": "",
+  "legacy": false,
+  "rarity": 217
+ },
+ {
+  "result": "Ice Calf Leash",
+  "a": "Ice Cube",
+  "b": "Cow Cube",
+  "tier": 16,
+  "note": "",
+  "legacy": false,
+  "rarity": 226
+ },
+ {
+  "result": "Steel Axe Handle",
+  "a": "Ice Cube",
+  "b": "Lazy Cobra",
+  "tier": 16,
+  "note": "",
+  "legacy": false,
+  "rarity": 214
+ },
+ {
+  "result": "Mini Mammoth Leash",
+  "a": "Frozen DNA Fragment A",
+  "b": "Frozen DNA Fragment B",
+  "tier": 17,
+  "note": "",
+  "legacy": false,
+  "rarity": 363
+ }
+]
