@@ -1,0 +1,13 @@
+# Game art made from your own install - personal use only, never commit
+js/icons.js
+*.rttex
+items.dat
+game/
+
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
