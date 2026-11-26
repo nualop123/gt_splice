@@ -128,8 +128,6 @@ python tools/make_icons.py --game "%LOCALAPPDATA%\Growtopia\game" --items "%LOCA
 
 จะได้ไฟล์ `js/icons.js` แล้วเว็บจะใช้รูปจริงแทนรูปเมล็ดวาดเอง ไฟล์นี้อยู่ใน `.gitignore` แล้ว
 
-> ⚠️ **อย่า commit หรืออัป `js/icons.js` ขึ้นเว็บ** เพราะเป็นภาพของเกม
-
 ## อัปเดตสูตร
 
 แก้ไฟล์ `data/wiki_recipes.txt` เขียนสูตรละบรรทัดใต้หัว Tier:
